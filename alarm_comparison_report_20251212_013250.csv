@@ -1,0 +1,39 @@
+Alarm ID,Alarm Name,UI State,Controller State,Pass/Fail,UI Timestamp,Controller Timestamp
+AQ00001,Mild Steel Corrosion rate above HH limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00002,Mild Steel Corrosion rate above High limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00003,Mild Steel Corrosion Sensor Error,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00004,Copper Corrosion rate above HH limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00005,Copper Corrosion rate above High limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00006,Copper Corrosion Sensor Error,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00007,Emergency Stop Activated,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00008,Conductivity above HH limit: High potential for scaling,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00009,Conductivity above High limit: Potential for scaling issues,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00010,Conductivity below Low limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00011,Conductivity value below LL limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00012,Conductivity Sensor Error,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00013,Product value above HH limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00014,Product value above High limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00015,Product concentration below Low limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00016,Product concentration below LL limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00017,Polymer concentration above HH limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00018,Polymer value above High limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00019,Polymer concentration below Low limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00020,Polymer concentration below LL limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00021,ORP value above HH limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00022,ORP value above High limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00023,ORP value below Low limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00024,ORP value below LL limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00025,ORP Sensor Error,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00026,pH value above HH limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00027,pH value above High limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00028,pH value below Low limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00029,pH value below LL limit,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00030,pH Sensor Error,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00031,Relay 1 Pump Timeout,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00032,Relay 2 Pump Timeout,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00033,Relay 3 Pump Timeout,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00034,Relay 6 Pump Timeout,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00036,Relay 8 Pump Timeout,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00065,Fluorometer Comm Error,Active,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00066,Sensor Board Comm Error,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50
+AQ00067,Relay Board Comm Error,Clear,Not Found,Fail,2025-12-12 01:32:50,2025-12-12 01:32:50

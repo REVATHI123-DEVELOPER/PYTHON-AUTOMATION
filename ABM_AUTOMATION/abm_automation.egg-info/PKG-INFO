@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: abm-automation
+Version: 1.0.0
+Summary: IoT Alarm Automation and QA tools
+Author: Revathi
+Requires-Dist: requests
+Requires-Dist: pytest

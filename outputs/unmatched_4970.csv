@@ -1,0 +1,9 @@
+Alarm ID,Alarm Name
+AQ00007,Emergency Stop Activated
+AQ00041,No Data Alarm – System not communicating with Ackumen beyond configured time limit
+AQ00064,Insufficient Sample Flow: System shut down
+AQ00076,System Interlock Activated: System shut down
+AQ00104,Current value above HH Limit
+AQ00105,Current value above High Limit
+AQ00106,Current value above Low Limit
+AQ00107,Current value above LL Limit

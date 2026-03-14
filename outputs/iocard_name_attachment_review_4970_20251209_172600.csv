@@ -1,0 +1,51 @@
+IOCard_CSV_Name,TagName,Suffixes,Matched_IOCard_API_Name,Match_Source,Confidence,Base_Controller_Tag
+Ackumen Sensor Board,ph_probe,"l, ll, h, hh, comm",,no_match,0.00,ackumen_sensor_board_ph_probe
+Ackumen Sensor Board,orp,"l, ll, h, hh, comm",,no_match,0.00,ackumen_sensor_board_orp
+Ackumen Sensor Board,corrosion_probe_1,"h, hh, comm",,no_match,0.00,ackumen_sensor_board_corrosion_probe_1
+Ackumen Sensor Board,corrosion_probe_2,"h, hh, comm",,no_match,0.00,ackumen_sensor_board_corrosion_probe_2
+Ackumen Sensor Board,rtd,"l, ll, h, hh",,no_match,0.00,ackumen_sensor_board_rtd
+Ackumen Sensor Board,rtd_corrosion,"l, ll, h, hh",,no_match,0.00,ackumen_sensor_board_rtd_corrosion
+Ackumen Sensor Board,rtd_toroidal,"l, ll, h, hh",,no_match,0.00,ackumen_sensor_board_rtd_toroidal
+Ackumen Sensor Board,analog_in_1,"l, ll, h, hh",,no_match,0.00,ackumen_sensor_board_analog_in_1
+Ackumen Sensor Board,analog_in_2,"l, ll, h, hh",,no_match,0.00,ackumen_sensor_board_analog_in_2
+Ackumen Sensor Board,analog_in_3,"l, ll, h, hh",,no_match,0.00,ackumen_sensor_board_analog_in_3
+Ackumen Sensor Board,analog_in_4,"l, ll, h, hh",,no_match,0.00,ackumen_sensor_board_analog_in_4
+Ackumen Sensor Board,electrode_conductivity,"l, ll, h, hh",,no_match,0.00,ackumen_sensor_board_electrode_conductivity
+Ackumen Sensor Board,toroidal_conductivity,"l, ll, h, hh",,no_match,0.00,ackumen_sensor_board_toroidal_conductivity
+Ackumen Sensor Board,counter_1,"h, hh",,no_match,0.00,ackumen_sensor_board_counter_1
+Ackumen Sensor Board,counter_2,"h, hh",,no_match,0.00,ackumen_sensor_board_counter_2
+Ackumen Fluorometer?,fluorometer_ch_1,"l, ll, h, hh",,no_match,0.00,ackumen_fluorometer_fluorometer_ch_1
+Ackumen Fluorometer?,fluorometer_ch_2,"l, ll, h, hh",,no_match,0.00,ackumen_fluorometer_fluorometer_ch_2
+Ackumen Fluorometer?,turbidity,"h, hh",,no_match,0.00,ackumen_fluorometer_turbidity
+Ackumen Fluorometer?,cellfouling,"h, hh",,no_match,0.00,ackumen_fluorometer_cellfouling
+Ackumen Relay Board,relay1,to,,no_match,0.00,ackumen_relay_board_relay1
+Ackumen Relay Board,relay2,to,,no_match,0.00,ackumen_relay_board_relay2
+Ackumen Relay Board,relay3,to,,no_match,0.00,ackumen_relay_board_relay3
+Ackumen Relay Board,relay4,to,,no_match,0.00,ackumen_relay_board_relay4
+Ackumen Relay Board,relay5,to,,no_match,0.00,ackumen_relay_board_relay5
+Ackumen Relay Board,relay6,to,,no_match,0.00,ackumen_relay_board_relay6
+Ackumen Relay Board,relay7,to,,no_match,0.00,ackumen_relay_board_relay7
+Ackumen Relay Board,relay8,to,,no_match,0.00,ackumen_relay_board_relay8
+Standard I/O_91,ph_probe,"l, ll, h, hh",,no_match,0.00,standard_io_91_ph_probe
+Standard I/O_92,orp,"l, ll, h, hh",,no_match,0.00,standard_io_92_orp
+Standard I/O_93,rtd,"l, ll, h, hh",,no_match,0.00,standard_io_93_rtd
+Standard I/O_93,electrode_conductivity,"l, ll, h, hh",,no_match,0.00,standard_io_93_electrode_conductivity
+Standard I/O_95,relay1,to,,no_match,0.00,standard_io_95_relay1
+Standard I/O_95,relay2,to,,no_match,0.00,standard_io_95_relay2
+Standard I/O_95,relay3,to,,no_match,0.00,standard_io_95_relay3
+Standard I/O_95,relay4,to,,no_match,0.00,standard_io_95_relay4
+Standard I/O_95,relay5,to,,no_match,0.00,standard_io_95_relay5
+Standard I/O_95,relay6,to,,no_match,0.00,standard_io_95_relay6
+Standard I/O_96,counter_1,"h, hh",,no_match,0.00,standard_io_96_counter_1
+Standard I/O_96,counter_2,"h, hh",,no_match,0.00,standard_io_96_counter_2
+Standard I/O_96,analog_in_1,"l, ll, h, hh, comm",,no_match,0.00,standard_io_96_analog_in_1
+Standard I/O_96,analog_in_2,"l, ll, h, hh, comm",,no_match,0.00,standard_io_96_analog_in_2
+Standard I/O_96,analog_in_3,"l, ll, h, hh, comm",,no_match,0.00,standard_io_96_analog_in_3
+Standard I/O_96,analog_in_4,"l, ll, h, hh, comm",,no_match,0.00,standard_io_96_analog_in_4
+oxisure,free_halogen,"l, ll, h, hh, comm",,no_match,0.00,oxisure_free_halogen
+oxisure,ph,"l, ll, h, hh, comm",,no_match,0.00,oxisure_ph
+oxisure,cond,"l, ll, h, hh, comm",,no_match,0.00,oxisure_cond
+oxisure,orp,"l, ll, h, hh, comm",,no_match,0.00,oxisure_orp
+oxisure,temp,"l, ll, h, hh, comm",,no_match,0.00,oxisure_temp
+Mild Steel Corrosion,corrosion_probe_1,"h, hh",,no_match,0.00,mild_steel_corrosion_corrosion_probe_1
+Cu Corrosion,corrosion_probe_2,"h, hh",,no_match,0.00,cu_corrosion_corrosion_probe_2

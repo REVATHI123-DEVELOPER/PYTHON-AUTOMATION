@@ -1,0 +1,49 @@
+Alarm ID,Alarm Name
+AQ00001,Mild Steel Corrosion rate above HH limit
+AQ00007,Emergency Stop Activated
+AQ00032,Relay 2 Pump Timeout: Check pump/valve/inventory
+AQ00036,Relay 8 Pump Timeout: Check pump/valve/inventory
+AQ00037,Temperature read by corrosion sensor
+AQ00038,Temperature read by corrosion sensor
+AQ00039,Temperature read by corrosion sensor
+AQ00040,Temperature read by corrosion sensor
+AQ00041,No Data Alarm – System not communicating with Ackumen beyond configured time limit
+AQ00047,Conductivity HH
+AQ00047,Free Cl HH
+AQ00047,pH HH
+AQ00047,ORP HH
+AQ00047,Flow HH
+AQ00048,Conductivity H
+AQ00048,Free Cl H
+AQ00048,pH H
+AQ00048,ORP H
+AQ00048,Flow H
+AQ00049,Conductivity L
+AQ00049,Free Cl L
+AQ00049,pH L
+AQ00049,ORP L
+AQ00049,Flow L
+AQ00050,Conductivity LL
+AQ00050,Free Cl LL
+AQ00050,pH LL
+AQ00050,ORP LL
+AQ00050,Flow LL
+AQ00059,Turbidity value above HH limit
+AQ00060,Turbidity value above High limit
+AQ00061,Cell Fouling value above HH limit: Clean fluorometer cell
+AQ00062,Cell Fouling value above High limit: Cleaning fluorometer cell recommended
+AQ00064,Insufficient Sample Flow: System shut down
+AQ00076,System Interlock Activated: System shut down
+AQ00100,Digital Counter 1 value above High limit
+AQ00101,Digital Counter 1 value above HH limit
+AQ00102,Digital Counter 2 value above High limit
+AQ00103,Digital Counter 2 value above HH limit
+AQ00104,Current value above HH Limit
+AQ00105,Current value above High Limit
+AQ00106,Current value above Low Limit
+AQ00107,Current value above LL Limit
+AQ00135,Relay 7 Timeout
+AQ00110,Temperature read by toroidal conductivity probe
+AQ00111,Temperature read by toroidal conductivity probe
+AQ00112,Temperature read by toroidal conductivity probe
+AQ00113,Temperature read by toroidal conductivity probe

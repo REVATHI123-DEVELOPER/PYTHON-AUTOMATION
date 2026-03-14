@@ -1,0 +1,9 @@
+device,tag,simulation
+Sensor,ph_probe,ph_steady
+Sensor,electrode_conductivity,ec_sim
+Sensor,orp,orp_sim
+Sensor,analog_in_1,flow_sim
+Sensor,corrosion_probe_1,corr_1_sim
+Sensor,corrosion_probe_2,corr_2_sim
+Sensor,turbidity,turb_sim
+

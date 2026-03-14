@@ -1,0 +1,47 @@
+Alarm ID,Alarm Name
+AQ00007,Emergency Stop Activated
+AQ00037,Temperature read by corrosion sensor
+AQ00038,Temperature read by corrosion sensor
+AQ00039,Temperature read by corrosion sensor
+AQ00040,Temperature read by corrosion sensor
+AQ00047,Conductivity HH
+AQ00047,Free Cl HH
+AQ00047,pH HH
+AQ00047,ORP HH
+AQ00047,Flow HH
+AQ00050,Conductivity LL
+AQ00050,Free Cl LL
+AQ00050,pH LL
+AQ00050,ORP LL
+AQ00050,Flow LL
+AQ00051,Conductivity HH
+AQ00051,Free Cl HH
+AQ00051,pH HH
+AQ00051,ORP HH
+AQ00051,Flow HH
+AQ00054,Conductivity LL
+AQ00054,Free Cl LL
+AQ00054,pH LL
+AQ00054,ORP LL
+AQ00054,Flow LL
+AQ00055,Conductivity HH
+AQ00055,Free Cl HH
+AQ00055,pH HH
+AQ00055,ORP HH
+AQ00055,Flow HH
+AQ00058,Conductivity LL
+AQ00058,Free Cl LL
+AQ00058,pH LL
+AQ00058,ORP LL
+AQ00058,Flow LL
+AQ00064,Insufficient Sample Flow: System shut down
+AQ00076,System Interlock Activated: System shut down
+AQ00100,Digital Counter 1 value above High limit
+AQ00101,Digital Counter 1 value above HH limit
+AQ00102,Digital Counter 2 value above High limit
+AQ00103,Digital Counter 2 value above HH limit
+AQ00104,Current value above HH Limit
+AQ00105,Current value above High Limit
+AQ00106,Current value above Low Limit
+AQ00107,Current value above LL Limit
+AQ00135,Relay 7 Timeout

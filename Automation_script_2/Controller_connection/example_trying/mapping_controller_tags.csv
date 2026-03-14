@@ -1,0 +1,51 @@
+Name,TagName,
+Ackumen Sensor Board,ph_probe,"L, LL, H, HH, comm"
+Ackumen Sensor Board,orp,"L, LL, H, HH, comm"
+Ackumen Sensor Board,corrosion_probe_1,"H, HH, comm"
+Ackumen Sensor Board,corrosion_probe_2,"H, HH, comm"
+Ackumen Sensor Board,rtd,"L, LL, H, HH"
+Ackumen Sensor Board,rtd_corrosion,"L, LL, H, HH"
+Ackumen Sensor Board,rtd_toroidal,"L, LL, H, HH"
+Ackumen Sensor Board,analog_in_1,"L, LL, H, HH"
+Ackumen Sensor Board,analog_in_2,"L, LL, H, HH"
+Ackumen Sensor Board,analog_in_3,"L, LL, H, HH"
+Ackumen Sensor Board,analog_in_4,"L, LL, H, HH"
+Ackumen Sensor Board,electrode_conductivity,"L, LL, H, HH, comm"
+Ackumen Sensor Board,toroidal_conductivity,"L, LL, H, HH"
+Ackumen Sensor Board,counter_1,"H, HH"
+Ackumen Sensor Board,counter_2,"H, HH"
+Ackumen Fluorometer,fluorometer_ch_1,"L, LL, H, HH, comm"
+Ackumen Fluorometer,fluorometer_ch_2,"L, LL, H, HH, comm"
+Ackumen Fluorometer,turbidity,"H, HH"
+Ackumen Fluorometer,cellfouling,"H, HH"
+Ackumen Relay Board,relay1,to
+Ackumen Relay Board,relay2,to
+Ackumen Relay Board,relay3,to
+Ackumen Relay Board,relay4,to
+Ackumen Relay Board,relay5,to
+Ackumen Relay Board,relay6,to
+Ackumen Relay Board,relay7,to
+Ackumen Relay Board,relay8,to
+Standard I/O_91,ph_probe,"L, LL, H, HH, comm"
+Standard I/O_92,orp,"L, LL, H, HH, comm"
+Standard I/O_93,rtd,"L, LL, H, HH"
+Standard I/O_93,electrode_conductivity,"L, LL, H, HH, comm"
+Standard I/O_95,relay1,to
+Standard I/O_95,relay2,to
+Standard I/O_95,relay3,to
+Standard I/O_95,relay4,to
+Standard I/O_95,relay5,to
+Standard I/O_95,relay6,to
+Standard I/O_96,counter_1,"H, HH, comm"
+Standard I/O_96,counter_2,"H, HH, comm"
+Standard I/O_96,analog_in_1,"L, LL, H, HH, Comm"
+Standard I/O_96,analog_in_2,"L, LL, H, HH, Comm"
+Standard I/O_96,analog_in_3,"L, LL, H, HH, Comm"
+Standard I/O_96,analog_in_4,"L, LL, H, HH, Comm"
+oxisure,free_halogen,"L, LL, H, HH, Comm"
+oxisure,ph,"L, LL, H, HH, Comm"
+oxisure,cond,"L, LL, H, HH, Comm"
+oxisure,orp,"L, LL, H, HH, Comm"
+oxisure,temp,"L, LL, H, HH, Comm"
+Mild Steel Corrosion,corrosion_probe_1,"H, HH, comm"
+Cu Corrosion,corrosion_probe_2,"H, HH, comm"

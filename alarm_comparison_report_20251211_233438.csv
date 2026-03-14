@@ -1,0 +1,135 @@
+Alarm ID,Alarm Name,UI State,Controller State,Pass/Fail,Occurrences,Alarm Configuration,UI Timestamp,Controller Timestamp
+AQ00001,Mild Steel Corrosion rate above HH limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00002,Mild Steel Corrosion rate above High limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00003,Mild Steel Corrosion Sensor Error,Clear,Not Found,Fail,0,Enabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00004,Copper Corrosion rate above HH limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00005,Copper Corrosion rate above High limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00006,Copper Corrosion Sensor Error,Clear,Not Found,Fail,0,Enabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00007,Emergency Stop Activated,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00008,Conductivity above HH limit: High potential for scaling,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00009,Conductivity above High limit: Potential for scaling issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00010,Conductivity below Low limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00011,Conductivity value below LL limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00012,Conductivity Sensor Error,Clear,Not Found,Fail,0,Disabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00013,Product value above HH limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00014,Product value above High limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00015,Product concentration below Low limit: Potential for performance issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00016,Product concentration below LL limit: High potential for performance issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00017,Polymer concentration above HH limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00018,Polymer value above High limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00019,Polymer concentration below Low limit: Potential for scaling issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00020,Polymer concentration below LL limit: High potential for scaling issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00021,ORP value above HH limit: High potential for yellow metal corrosion,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00022,ORP value above High limit: potential for yellow metal corrosion,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00023,ORP value below Low limit: potential for microbio issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00024,ORP value below LL limit: high potential for microbio issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00025,ORP Sensor Error,Clear,Not Found,Fail,0,Enabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00026,pH value above HH limit: high potential for scaling issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00027,pH value above High limit: potential for scaling issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00028,pH value below Low limit; Potential for corrosion issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00029,pH value below LL limit: High potential for corrosion issues,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00030,pH Sensor Error,Clear,Not Found,Fail,0,Disabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00031,Relay 1 Pump Timeout: Check pump/valve/inventory,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00032,Relay 2 Pump Timeout: Check pump/valve/inventory,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00033,Relay 3 Pump Timeout: Check pump/valve/inventory,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00034,Relay 6 Pump Timeout: Check pump/valve/inventory,Clear,Not Found,Fail,0,Enabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00036,Relay 8 Pump Timeout: Check pump/valve/inventory,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00037,Temperature read by corrosion sensor,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00038,Temperature read by corrosion sensor,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00039,Temperature read by corrosion sensor,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00040,Temperature read by corrosion sensor,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00041,No Data Alarm – System not communicating with Ackumen beyond configured time limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00043,Skid Flow HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00044,Flow rate through Skid above High limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00045,Flow rate through skid below Low limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00046,Insufficient sample flow to Ackumen skid,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00047,Conductivity HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00047,Free Cl HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00047,pH HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00047,ORP HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00047,Flow HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00048,Conductivity H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00048,Free Cl H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00048,pH H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00048,ORP H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00048,Flow H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00049,Conductivity L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00049,Free Cl L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00049,pH L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00049,ORP L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00049,Flow L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00050,Conductivity LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00050,Free Cl LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00050,pH LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00050,ORP LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00050,Flow LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00051,Conductivity HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00051,Free Cl HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00051,pH HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00051,ORP HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00051,Flow HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00052,Conductivity H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00052,Free Chlorine H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00052,pH H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00052,ORP H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00052,Flow H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00053,Conductivity L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00053,Free Cl L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00053,pH L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00053,ORP L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00053,Flow L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00054,Conductivity LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00054,Free Cl LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00054,pH LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00054,ORP LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00054,Flow LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00055,Conductivity HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00055,Free Cl HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00055,pH HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00055,ORP HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00055,Flow HH,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00056,Conductivity H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00056,Free Cl H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00056,pH H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00056,ORP H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00056,Flow H,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00057,Conductivity L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00057,Free Cl L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00057,pH L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00057,ORP L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00057,Flow L,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00058,Conductivity LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00058,Free Cl LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00058,pH LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00058,ORP LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00058,Flow LL,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00059,Turbidity value above HH limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00060,Turbidity value above High limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00061,Cell Fouling value above HH limit: Clean fluorometer cell,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00062,Cell Fouling value above High limit: Cleaning fluorometer cell recommended,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00064,Insufficient Sample Flow: System shut down,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00065,Fluorometer Comm Error,Active,Active,Pass,1,Enabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00066,Sensor Board Comm Error,Clear,Not Found,Fail,0,Enabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00067,Relay Board Comm Error,Clear,Not Found,Fail,0,Disabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00076,System Interlock Activated: System shut down,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00091,Water Temperature,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00092,Water Temperature,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00093,Water Temperature,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00094,Water Temperature,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00100,Digital Counter 1 value above High limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00101,Digital Counter 1 value above HH limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00102,Digital Counter 2 value above High limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00103,Digital Counter 2 value above HH limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00104,Current value above HH Limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00105,Current value above High Limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00106,Current value above Low Limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00107,Current value above LL Limit,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00108,Flurometer channel1 comm error,Active,Not Found,Fail,5,Disabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00109,Flurometer channel2 comm error,Active,Not Found,Fail,7,Enabled,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00132,Relay 4 Timeout,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00133,Relay 5 Timeout,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00135,Relay 7 Timeout,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00110,Temperature read by toroidal conductivity probe,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00111,Temperature read by toroidal conductivity probe,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00112,Temperature read by toroidal conductivity probe,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38
+AQ00113,Temperature read by toroidal conductivity probe,Clear,Not Found,Fail,0,Not Found,2025-12-11 23:34:38,2025-12-11 23:34:38

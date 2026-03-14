@@ -1,0 +1,152 @@
+Name,TagName,Unnamed: 2,Criticality,FriendlyName,FriendlyMapSource
+Ackumen Sensor Board,ph_probe,"L, LL, H, HH, comm",L,Not mapped,Not mapped
+Ackumen Sensor Board,ph_probe,"L, LL, H, HH, comm",LL,Not mapped,Not mapped
+Ackumen Sensor Board,ph_probe,"L, LL, H, HH, comm",H,Not mapped,Not mapped
+Ackumen Sensor Board,ph_probe,"L, LL, H, HH, comm",HH,Not mapped,Not mapped
+Ackumen Sensor Board,ph_probe,"L, LL, H, HH, comm",comm,Not mapped,Not mapped
+Ackumen Sensor Board,orp,"L, LL, H, HH, comm",L,Not mapped,Not mapped
+Ackumen Sensor Board,orp,"L, LL, H, HH, comm",LL,Not mapped,Not mapped
+Ackumen Sensor Board,orp,"L, LL, H, HH, comm",H,Not mapped,Not mapped
+Ackumen Sensor Board,orp,"L, LL, H, HH, comm",HH,Not mapped,Not mapped
+Ackumen Sensor Board,orp,"L, LL, H, HH, comm",comm,Not mapped,Not mapped
+Ackumen Sensor Board,corrosion_probe_1,"H, HH, comm",H,Not mapped,Not mapped
+Ackumen Sensor Board,corrosion_probe_1,"H, HH, comm",HH,Not mapped,Not mapped
+Ackumen Sensor Board,corrosion_probe_1,"H, HH, comm",comm,Not mapped,Not mapped
+Ackumen Sensor Board,corrosion_probe_2,"H, HH, comm",H,Not mapped,Not mapped
+Ackumen Sensor Board,corrosion_probe_2,"H, HH, comm",HH,Not mapped,Not mapped
+Ackumen Sensor Board,corrosion_probe_2,"H, HH, comm",comm,Not mapped,Not mapped
+Ackumen Sensor Board,rtd,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Sensor Board,rtd,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Sensor Board,rtd,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,rtd,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,rtd_corrosion,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Sensor Board,rtd_corrosion,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Sensor Board,rtd_corrosion,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,rtd_corrosion,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,rtd_toroidal,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Sensor Board,rtd_toroidal,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Sensor Board,rtd_toroidal,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,rtd_toroidal,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_1,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_1,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_1,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_1,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_2,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_2,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_2,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_2,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_3,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_3,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_3,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_3,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_4,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_4,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_4,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,analog_in_4,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,electrode_conductivity,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Sensor Board,electrode_conductivity,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Sensor Board,electrode_conductivity,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,electrode_conductivity,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,toroidal_conductivity,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Sensor Board,toroidal_conductivity,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Sensor Board,toroidal_conductivity,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,toroidal_conductivity,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,counter_1,"H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,counter_1,"H, HH",HH,Not mapped,Not mapped
+Ackumen Sensor Board,counter_2,"H, HH",H,Not mapped,Not mapped
+Ackumen Sensor Board,counter_2,"H, HH",HH,Not mapped,Not mapped
+Ackumen Fluorometer,fluorometer_ch_1,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Fluorometer,fluorometer_ch_1,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Fluorometer,fluorometer_ch_1,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Fluorometer,fluorometer_ch_1,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Fluorometer,fluorometer_ch_2,"L, LL, H, HH",L,Not mapped,Not mapped
+Ackumen Fluorometer,fluorometer_ch_2,"L, LL, H, HH",LL,Not mapped,Not mapped
+Ackumen Fluorometer,fluorometer_ch_2,"L, LL, H, HH",H,Not mapped,Not mapped
+Ackumen Fluorometer,fluorometer_ch_2,"L, LL, H, HH",HH,Not mapped,Not mapped
+Ackumen Fluorometer,turbidity,"H, HH",H,Not mapped,Not mapped
+Ackumen Fluorometer,turbidity,"H, HH",HH,Not mapped,Not mapped
+Ackumen Fluorometer,cellfouling,"H, HH",H,Not mapped,Not mapped
+Ackumen Fluorometer,cellfouling,"H, HH",HH,Not mapped,Not mapped
+Ackumen Relay Board,relay1,to,to,Not mapped,Not mapped
+Ackumen Relay Board,relay2,to,to,Not mapped,Not mapped
+Ackumen Relay Board,relay3,to,to,Not mapped,Not mapped
+Ackumen Relay Board,relay4,to,to,Not mapped,Not mapped
+Ackumen Relay Board,relay5,to,to,Not mapped,Not mapped
+Ackumen Relay Board,relay6,to,to,Not mapped,Not mapped
+Ackumen Relay Board,relay7,to,to,Not mapped,Not mapped
+Ackumen Relay Board,relay8,to,to,Not mapped,Not mapped
+Standard I/O_91,ph_probe,"L, LL, H, HH",L,Not mapped,Not mapped
+Standard I/O_91,ph_probe,"L, LL, H, HH",LL,Not mapped,Not mapped
+Standard I/O_91,ph_probe,"L, LL, H, HH",H,Not mapped,Not mapped
+Standard I/O_91,ph_probe,"L, LL, H, HH",HH,Not mapped,Not mapped
+Standard I/O_92,orp,"L, LL, H, HH",L,Not mapped,Not mapped
+Standard I/O_92,orp,"L, LL, H, HH",LL,Not mapped,Not mapped
+Standard I/O_92,orp,"L, LL, H, HH",H,Not mapped,Not mapped
+Standard I/O_92,orp,"L, LL, H, HH",HH,Not mapped,Not mapped
+Standard I/O_93,rtd,"L, LL, H, HH",L,Not mapped,Not mapped
+Standard I/O_93,rtd,"L, LL, H, HH",LL,Not mapped,Not mapped
+Standard I/O_93,rtd,"L, LL, H, HH",H,Not mapped,Not mapped
+Standard I/O_93,rtd,"L, LL, H, HH",HH,Not mapped,Not mapped
+Standard I/O_93,electrode_conductivity,"L, LL, H, HH",L,Not mapped,Not mapped
+Standard I/O_93,electrode_conductivity,"L, LL, H, HH",LL,Not mapped,Not mapped
+Standard I/O_93,electrode_conductivity,"L, LL, H, HH",H,Not mapped,Not mapped
+Standard I/O_93,electrode_conductivity,"L, LL, H, HH",HH,Not mapped,Not mapped
+Standard I/O_95,relay1,to,to,Not mapped,Not mapped
+Standard I/O_95,relay2,to,to,Not mapped,Not mapped
+Standard I/O_95,relay3,to,to,Not mapped,Not mapped
+Standard I/O_95,relay4,to,to,Not mapped,Not mapped
+Standard I/O_95,relay5,to,to,Not mapped,Not mapped
+Standard I/O_95,relay6,to,to,Not mapped,Not mapped
+Standard I/O_96,counter_1,"H, HH",H,Not mapped,Not mapped
+Standard I/O_96,counter_1,"H, HH",HH,Not mapped,Not mapped
+Standard I/O_96,counter_2,"H, HH",H,Not mapped,Not mapped
+Standard I/O_96,counter_2,"H, HH",HH,Not mapped,Not mapped
+Standard I/O_96,analog_in_1,"L, LL, H, HH, Comm",L,Not mapped,Not mapped
+Standard I/O_96,analog_in_1,"L, LL, H, HH, Comm",LL,Not mapped,Not mapped
+Standard I/O_96,analog_in_1,"L, LL, H, HH, Comm",H,Not mapped,Not mapped
+Standard I/O_96,analog_in_1,"L, LL, H, HH, Comm",HH,Not mapped,Not mapped
+Standard I/O_96,analog_in_1,"L, LL, H, HH, Comm",Comm,Not mapped,Not mapped
+Standard I/O_96,analog_in_2,"L, LL, H, HH, Comm",L,Not mapped,Not mapped
+Standard I/O_96,analog_in_2,"L, LL, H, HH, Comm",LL,Not mapped,Not mapped
+Standard I/O_96,analog_in_2,"L, LL, H, HH, Comm",H,Not mapped,Not mapped
+Standard I/O_96,analog_in_2,"L, LL, H, HH, Comm",HH,Not mapped,Not mapped
+Standard I/O_96,analog_in_2,"L, LL, H, HH, Comm",Comm,Not mapped,Not mapped
+Standard I/O_96,analog_in_3,"L, LL, H, HH, Comm",L,Not mapped,Not mapped
+Standard I/O_96,analog_in_3,"L, LL, H, HH, Comm",LL,Not mapped,Not mapped
+Standard I/O_96,analog_in_3,"L, LL, H, HH, Comm",H,Not mapped,Not mapped
+Standard I/O_96,analog_in_3,"L, LL, H, HH, Comm",HH,Not mapped,Not mapped
+Standard I/O_96,analog_in_3,"L, LL, H, HH, Comm",Comm,Not mapped,Not mapped
+Standard I/O_96,analog_in_4,"L, LL, H, HH, Comm",L,Not mapped,Not mapped
+Standard I/O_96,analog_in_4,"L, LL, H, HH, Comm",LL,Not mapped,Not mapped
+Standard I/O_96,analog_in_4,"L, LL, H, HH, Comm",H,Not mapped,Not mapped
+Standard I/O_96,analog_in_4,"L, LL, H, HH, Comm",HH,Not mapped,Not mapped
+Standard I/O_96,analog_in_4,"L, LL, H, HH, Comm",Comm,Not mapped,Not mapped
+oxisure,free_halogen,"L, LL, H, HH, Comm",L,Not mapped,Not mapped
+oxisure,free_halogen,"L, LL, H, HH, Comm",LL,Not mapped,Not mapped
+oxisure,free_halogen,"L, LL, H, HH, Comm",H,Not mapped,Not mapped
+oxisure,free_halogen,"L, LL, H, HH, Comm",HH,Not mapped,Not mapped
+oxisure,free_halogen,"L, LL, H, HH, Comm",Comm,Not mapped,Not mapped
+oxisure,ph,"L, LL, H, HH, Comm",L,Not mapped,Not mapped
+oxisure,ph,"L, LL, H, HH, Comm",LL,Not mapped,Not mapped
+oxisure,ph,"L, LL, H, HH, Comm",H,Not mapped,Not mapped
+oxisure,ph,"L, LL, H, HH, Comm",HH,Not mapped,Not mapped
+oxisure,ph,"L, LL, H, HH, Comm",Comm,Not mapped,Not mapped
+oxisure,cond,"L, LL, H, HH, Comm",L,Not mapped,Not mapped
+oxisure,cond,"L, LL, H, HH, Comm",LL,Not mapped,Not mapped
+oxisure,cond,"L, LL, H, HH, Comm",H,Not mapped,Not mapped
+oxisure,cond,"L, LL, H, HH, Comm",HH,Not mapped,Not mapped
+oxisure,cond,"L, LL, H, HH, Comm",Comm,Not mapped,Not mapped
+oxisure,orp,"L, LL, H, HH, Comm",L,Not mapped,Not mapped
+oxisure,orp,"L, LL, H, HH, Comm",LL,Not mapped,Not mapped
+oxisure,orp,"L, LL, H, HH, Comm",H,Not mapped,Not mapped
+oxisure,orp,"L, LL, H, HH, Comm",HH,Not mapped,Not mapped
+oxisure,orp,"L, LL, H, HH, Comm",Comm,Not mapped,Not mapped
+oxisure,temp,"L, LL, H, HH, Comm",L,Not mapped,Not mapped
+oxisure,temp,"L, LL, H, HH, Comm",LL,Not mapped,Not mapped
+oxisure,temp,"L, LL, H, HH, Comm",H,Not mapped,Not mapped
+oxisure,temp,"L, LL, H, HH, Comm",HH,Not mapped,Not mapped
+oxisure,temp,"L, LL, H, HH, Comm",Comm,Not mapped,Not mapped
+Mild Steel Corrosion,corrosion_probe_1,"H, HH",H,Not mapped,Not mapped
+Mild Steel Corrosion,corrosion_probe_1,"H, HH",HH,Not mapped,Not mapped
+Cu Corrosion,corrosion_probe_2,"H, HH",H,Not mapped,Not mapped
+Cu Corrosion,corrosion_probe_2,"H, HH",HH,Not mapped,Not mapped

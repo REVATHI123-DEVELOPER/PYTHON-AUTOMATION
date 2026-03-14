@@ -1,0 +1,180 @@
+fluorometer_fluorometer_ch_1 | io=fluorometer | tag=fluorometer_ch_1
+fluorometer15_fluorometer_ch_1 | io=fluorometer | tag=fluorometer_ch_1
+fluorometer_15_fluorometer_ch_1 | io=fluorometer | tag=fluorometer_ch_1
+fluorometer_fluorometer_ch_2 | io=fluorometer | tag=fluorometer_ch_2
+fluorometer15_fluorometer_ch_2 | io=fluorometer | tag=fluorometer_ch_2
+fluorometer_15_fluorometer_ch_2 | io=fluorometer | tag=fluorometer_ch_2
+fluorometer_turbidity | io=fluorometer | tag=turbidity
+fluorometer15_turbidity | io=fluorometer | tag=turbidity
+fluorometer_15_turbidity | io=fluorometer | tag=turbidity
+fluorometer_cellfouling | io=fluorometer | tag=cellfouling
+fluorometer15_cellfouling | io=fluorometer | tag=cellfouling
+fluorometer_15_cellfouling | io=fluorometer | tag=cellfouling
+fluorometer_fluorometer_fluorometer_ch_2 | io=fluorometer | tag=fluorometer_fluorometer_ch_2
+fluorometer_fluorometer_fluorometer_channel_2 | io=fluorometer | tag=fluorometer_fluorometer_channel_2
+fluorometer fluorometer channel 2 | io= | tag=fluorometer fluorometer channel 2
+fluorometer_fluorometer_cellfouling | io=fluorometer | tag=fluorometer_cellfouling
+fluorometer_fluorometer_cell_fouling | io=fluorometer | tag=fluorometer_cell_fouling
+fluorometer cell fouling | io= | tag=fluorometer cell fouling
+fluorometer_fluorometer_turbidity | io=fluorometer | tag=fluorometer_turbidity
+fluorometer turbidity | io= | tag=fluorometer turbidity
+fluorometer_fluorometer_fluorometer_ch_1 | io=fluorometer | tag=fluorometer_fluorometer_ch_1
+fluorometer_fluorometer_fluorometer_channel_1 | io=fluorometer | tag=fluorometer_fluorometer_channel_1
+fluorometer fluorometer channel 1 | io= | tag=fluorometer fluorometer channel 1
+fluorometer_fluorometer_ch2_backgroundvalue | io=fluorometer | tag=fluorometer_ch2_backgroundvalue
+fluorometer_background_value | io=fluorometer | tag=background_value
+fluorometer_ch2_backgroundvalue | io= | tag=fluorometer_ch2_backgroundvalue
+background value | io= | tag=background value
+fluorometer_fluorometer_fextwatertemperature | io=fluorometer | tag=fluorometer_fextwatertemperature
+fluorometer_external_water_temperature | io=fluorometer | tag=external_water_temperature
+fluorometer_fextwatertemperature | io= | tag=fluorometer_fextwatertemperature
+external water temperature | io= | tag=external water temperature
+fluorometer_fluorometer_ch1_backgroundvalue | io=fluorometer | tag=fluorometer_ch1_backgroundvalue
+fluorometer_ch1_backgroundvalue | io= | tag=fluorometer_ch1_backgroundvalue
+fluorometer_fluorometer_ch2_customratio | io=fluorometer | tag=fluorometer_ch2_customratio
+fluorometer_custom_ratio | io=fluorometer | tag=custom_ratio
+fluorometer_ch2_customratio | io= | tag=fluorometer_ch2_customratio
+custom ratio | io= | tag=custom ratio
+fluorometer_fluorometer_ch1_customratio | io=fluorometer | tag=fluorometer_ch1_customratio
+fluorometer_ch1_customratio | io= | tag=fluorometer_ch1_customratio
+relay_relay1 | io=relay | tag=relay1
+relay2_relay1 | io=relay | tag=relay1
+relay_2_relay1 | io=relay | tag=relay1
+relay_relay2 | io=relay | tag=relay2
+relay2_relay2 | io=relay | tag=relay2
+relay_2_relay2 | io=relay | tag=relay2
+relay_relay3 | io=relay | tag=relay3
+relay2_relay3 | io=relay | tag=relay3
+relay_2_relay3 | io=relay | tag=relay3
+relay_relay4 | io=relay | tag=relay4
+relay2_relay4 | io=relay | tag=relay4
+relay_2_relay4 | io=relay | tag=relay4
+relay_relay5 | io=relay | tag=relay5
+relay2_relay5 | io=relay | tag=relay5
+relay_2_relay5 | io=relay | tag=relay5
+relay_relay6 | io=relay | tag=relay6
+relay2_relay6 | io=relay | tag=relay6
+relay_2_relay6 | io=relay | tag=relay6
+relay_relay7 | io=relay | tag=relay7
+relay2_relay7 | io=relay | tag=relay7
+relay_2_relay7 | io=relay | tag=relay7
+relay_relay8 | io=relay | tag=relay8
+relay2_relay8 | io=relay | tag=relay8
+relay_2_relay8 | io=relay | tag=relay8
+relay_relay_relay8 | io=relay | tag=relay_relay8
+relay_relay_relay_8 | io=relay | tag=relay_relay_8
+relay relay 8 | io= | tag=relay relay 8
+relay_relay_relay7 | io=relay | tag=relay_relay7
+relay_relay_relay_7 | io=relay | tag=relay_relay_7
+relay relay 7 | io= | tag=relay relay 7
+relay_relay_relay6 | io=relay | tag=relay_relay6
+relay_relay_relay_6 | io=relay | tag=relay_relay_6
+relay relay 6 | io= | tag=relay relay 6
+relay_relay_relay5 | io=relay | tag=relay_relay5
+relay_relay_relay_5 | io=relay | tag=relay_relay_5
+relay relay 5 | io= | tag=relay relay 5
+relay_relay_relay4 | io=relay | tag=relay_relay4
+relay_relay_relay_4 | io=relay | tag=relay_relay_4
+relay relay 4 | io= | tag=relay relay 4
+relay_relay_relay3 | io=relay | tag=relay_relay3
+relay_relay_relay_3 | io=relay | tag=relay_relay_3
+relay relay 3 | io= | tag=relay relay 3
+relay_relay_relay2 | io=relay | tag=relay_relay2
+relay_relay_relay_2 | io=relay | tag=relay_relay_2
+relay relay 2 | io= | tag=relay relay 2
+relay_relay_relay1 | io=relay | tag=relay_relay1
+relay_relay_relay_1 | io=relay | tag=relay_relay_1
+relay relay 1 | io= | tag=relay relay 1
+sensor_ph_probe | io=sensor | tag=ph_probe
+sensor3_ph_probe | io=sensor | tag=ph_probe
+sensor_3_ph_probe | io=sensor | tag=ph_probe
+sensor_orp | io=sensor | tag=orp
+sensor3_orp | io=sensor | tag=orp
+sensor_3_orp | io=sensor | tag=orp
+sensor_corrosion_probe_1 | io=sensor | tag=corrosion_probe_1
+sensor3_corrosion_probe_1 | io=sensor | tag=corrosion_probe_1
+sensor_3_corrosion_probe_1 | io=sensor | tag=corrosion_probe_1
+sensor_corrosion_probe_2 | io=sensor | tag=corrosion_probe_2
+sensor3_corrosion_probe_2 | io=sensor | tag=corrosion_probe_2
+sensor_3_corrosion_probe_2 | io=sensor | tag=corrosion_probe_2
+sensor_rtd | io=sensor | tag=rtd
+sensor3_rtd | io=sensor | tag=rtd
+sensor_3_rtd | io=sensor | tag=rtd
+sensor_rtd_corrosion | io=sensor | tag=rtd_corrosion
+sensor3_rtd_corrosion | io=sensor | tag=rtd_corrosion
+sensor_3_rtd_corrosion | io=sensor | tag=rtd_corrosion
+sensor_rtd_toroidal | io=sensor | tag=rtd_toroidal
+sensor3_rtd_toroidal | io=sensor | tag=rtd_toroidal
+sensor_3_rtd_toroidal | io=sensor | tag=rtd_toroidal
+sensor_analog_in_1 | io=sensor | tag=analog_in_1
+sensor3_analog_in_1 | io=sensor | tag=analog_in_1
+sensor_3_analog_in_1 | io=sensor | tag=analog_in_1
+sensor_analog_in_2 | io=sensor | tag=analog_in_2
+sensor3_analog_in_2 | io=sensor | tag=analog_in_2
+sensor_3_analog_in_2 | io=sensor | tag=analog_in_2
+sensor_analog_in_3 | io=sensor | tag=analog_in_3
+sensor3_analog_in_3 | io=sensor | tag=analog_in_3
+sensor_3_analog_in_3 | io=sensor | tag=analog_in_3
+sensor_analog_in_4 | io=sensor | tag=analog_in_4
+sensor3_analog_in_4 | io=sensor | tag=analog_in_4
+sensor_3_analog_in_4 | io=sensor | tag=analog_in_4
+sensor_analog_op_1 | io=sensor | tag=analog_op_1
+sensor3_analog_op_1 | io=sensor | tag=analog_op_1
+sensor_3_analog_op_1 | io=sensor | tag=analog_op_1
+sensor_analog_op_2 | io=sensor | tag=analog_op_2
+sensor3_analog_op_2 | io=sensor | tag=analog_op_2
+sensor_3_analog_op_2 | io=sensor | tag=analog_op_2
+sensor_electrode_conductivity | io=sensor | tag=electrode_conductivity
+sensor3_electrode_conductivity | io=sensor | tag=electrode_conductivity
+sensor_3_electrode_conductivity | io=sensor | tag=electrode_conductivity
+sensor_toroidal_conductivity | io=sensor | tag=toroidal_conductivity
+sensor3_toroidal_conductivity | io=sensor | tag=toroidal_conductivity
+sensor_3_toroidal_conductivity | io=sensor | tag=toroidal_conductivity
+sensor_counter_1 | io=sensor | tag=counter_1
+sensor3_counter_1 | io=sensor | tag=counter_1
+sensor_3_counter_1 | io=sensor | tag=counter_1
+sensor_counter_2 | io=sensor | tag=counter_2
+sensor3_counter_2 | io=sensor | tag=counter_2
+sensor_3_counter_2 | io=sensor | tag=counter_2
+sensor_sensor_rtd_corrosion | io=sensor | tag=sensor_rtd_corrosion
+sensor rtd corrosion | io= | tag=sensor rtd corrosion
+sensor_sensor_corrosion_probe_1 | io=sensor | tag=sensor_corrosion_probe_1
+sensor_sensor_corrosion_mild_steel | io=sensor | tag=sensor_corrosion_mild_steel
+sensor corrosion (mild steel) | io= | tag=sensor corrosion (mild steel)
+sensor_sensor_orp | io=sensor | tag=sensor_orp
+sensor orp | io= | tag=sensor orp
+sensor_sensor_counter_2 | io=sensor | tag=sensor_counter_2
+sensor counter 2 | io= | tag=sensor counter 2
+sensor_sensor_counter_1 | io=sensor | tag=sensor_counter_1
+sensor counter 1 | io= | tag=sensor counter 1
+sensor_sensor_toroidal_conductivity | io=sensor | tag=sensor_toroidal_conductivity
+sensor toroidal conductivity | io= | tag=sensor toroidal conductivity
+sensor_sensor_electrode_conductivity | io=sensor | tag=sensor_electrode_conductivity
+sensor electrode conductivity | io= | tag=sensor electrode conductivity
+sensor_sensor_analog_in_4 | io=sensor | tag=sensor_analog_in_4
+sensor_sensor_analog_input_4 | io=sensor | tag=sensor_analog_input_4
+sensor analog input 4 | io= | tag=sensor analog input 4
+sensor_sensor_analog_in_3 | io=sensor | tag=sensor_analog_in_3
+sensor_sensor_analog_input_3 | io=sensor | tag=sensor_analog_input_3
+sensor analog input 3 | io= | tag=sensor analog input 3
+sensor_sensor_analog_in_2 | io=sensor | tag=sensor_analog_in_2
+sensor_sensor_analog_input_2 | io=sensor | tag=sensor_analog_input_2
+sensor analog input 2 | io= | tag=sensor analog input 2
+sensor_sensor_analog_in_1 | io=sensor | tag=sensor_analog_in_1
+sensor_sensor_analog_input_1 | io=sensor | tag=sensor_analog_input_1
+sensor analog input 1 | io= | tag=sensor analog input 1
+sensor_sensor_rtd_toroidal | io=sensor | tag=sensor_rtd_toroidal
+sensor rtd toroidal | io= | tag=sensor rtd toroidal
+sensor_sensor_rtd | io=sensor | tag=sensor_rtd
+sensor rtd | io= | tag=sensor rtd
+sensor_sensor_corrosion_probe_2 | io=sensor | tag=sensor_corrosion_probe_2
+sensor_sensor_corrosion_copper | io=sensor | tag=sensor_corrosion_copper
+sensor corrosion (copper) | io= | tag=sensor corrosion (copper)
+sensor_sensor_ph_probe | io=sensor | tag=sensor_ph_probe
+sensor ph probe | io= | tag=sensor ph probe
+sensor_sensor_analog_op_2 | io=sensor | tag=sensor_analog_op_2
+sensor_sensor_analog_output_2 | io=sensor | tag=sensor_analog_output_2
+sensor analog output 2 | io= | tag=sensor analog output 2
+sensor_sensor_analog_op_1 | io=sensor | tag=sensor_analog_op_1
+sensor_sensor_analog_output_1 | io=sensor | tag=sensor_analog_output_1
+sensor analog output 1 | io= | tag=sensor analog output 1

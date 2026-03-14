@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abm-automation"
+version = "1.0.0"
+description = "IoT Alarm Automation and QA tools"
+authors = [{name = "Revathi"}]
+dependencies = ["requests", "pytest"]

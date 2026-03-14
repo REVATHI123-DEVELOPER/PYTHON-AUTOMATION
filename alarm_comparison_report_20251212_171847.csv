@@ -1,0 +1,53 @@
+Alarm ID,Alarm Name,UI State,Controller State,Pass/Fail,UI Timestamp,Controller Timestamp
+AQ00001,Steel Corrosion High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00004,Copper Corrosion High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00005,Copper Corrosion High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00008,Electrode Conductivity High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00009,Electrode Conductivity High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00010,Electrode Conductivity Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00011,Conductivity value below LL limit,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00013,Product Dosage High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00014,Product Dosage High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00015,Product Dosage Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00016,Product Dosage Low Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00017,Polymer Dosage High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00018,Polymer Dosage High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00019,Polymer Dosage Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00020,Polymer Dosage Low Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00021,ORP value above HH limit: High potential for yellow metal corrosion,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00022,ORP value above High limit: potential for yellow metal corrosion,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00023,ORP Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00024,ORP Low Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00026,pH High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00027,pH High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00028,pH Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00029,pH Low Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00031,Relay 1 Timeout,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00032,Relay 2 Timeout,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00033,Relay 3 Timeout,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00034,Relay 6 Timeout,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00035,Relay 8 Timeout,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00040,No data alarm,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00041,No data alarm,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00043,Analog Input 1 - Flow meter High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00044,Analog Input 1 - Flow meter High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00045,Analog Input 1 - Flow meter Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00046,Analog Input 1 - Flow meter Low Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00047,Analog Input 2 - High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00048,Analog Input 2 - High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00049,Analog Input 2 - Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00050,Analog Input 2 - Low Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00051,Analog Input 3 - High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00052,Analog Input 3 - High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00053,Analog Input 3 - Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00054,Analog Input 3 - Low Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00055,Analog Input 4 - High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00056,Analog Input 4 - High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00057,Analog Input 4 - Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00058,Analog Input 4 - Low Low,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00059,Turbidity High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00060,Turbidity High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00061,Cell Fouling High High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00062,Cell Fouling High,Clear,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00108,Flurometer channel1 comm error,Active,Not Found,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47
+AQ00109,Flurometer channel2 comm error,Active,412605,Fail,2025-12-12 17:18:47,2025-12-12 17:18:47

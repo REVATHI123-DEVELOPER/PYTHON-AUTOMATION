@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "user": {
+    "id": 1001,
+    "name": "Revathi Brungi",
+    "email": "revathi.brungi@example.com",
+    "phoneNumbers": [
+      { "type": "home", "number": "123-456-7890" },
+      { "type": "work", "number": "987-654-3210" }
+    ],
+    "address": {
+      "geo": {
+        "lat": 39.7817,
+        "lng": -89.6501
+      }
+    },
+    "preferences": {
+      "notificationsEnabled": true,
+      "theme": "dark",
+      "languages": ["English", "Spanish", "French"]
+    }
+  },
+  "recentOrders": [
+    {
+      "orderId": 101,
+      "totalAmount": 1226.49,
+      "items": [
+        { "name": "Laptop", "price": 1200.99 },
+        { "name": "Mouse", "price": 25.50 }
+      ]
+    },
+    {
+      "orderId": 102,
+      "totalAmount": 799.99,
+      "items": [
+        { "name": "Smartphone", "price": 799.99 }
+      ]
+    }
+  ],
+  "metadata": {
+    "requestId": "abc123xyz",
+    "responseTimeMs": 198
+  }
+}
